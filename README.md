@@ -30,30 +30,25 @@ My master's thesis research project: A comparative study of audio, text, and mul
 
 ### 四、執行環境與相關套件
 
-- 作業系統：Windows
-- 開發語言：Python
-- 開發工具：Visual Studio Code
-- 音訊處理工具：FFmpeg
+作業系統：Windows
 
-主要 Python 套件及版本如下：
+開發語言：Python
 
-| 套件名稱 | 版本 |
-|---|---|
-| torch | 2.12.1 |
-| torchaudio | 2.9.1 |
-| transformers | 4.44.2 |
-| openai-whisper | 20250625 |
-| scikit-learn | 1.7.2 |
-| numpy | 2.3.5 |
-| scipy | 1.16.3 |
-| librosa | 0.11.0 |
-| sounddevice | 0.5.3 |
-| soundfile | 0.13.1 |
-| joblib | 1.5.2 |
-| opencc-python-reimplemented | 0.1.7 |
-| huggingface_hub | 0.36.2 |
-| tokenizers | 0.19.1 |
-| safetensors | 0.8.0 |
+開發工具：Visual Studio Code
+
+主要使用套件包含 PyTorch、Transformers、Whisper、Scikit-learn、NumPy、Librosa、SoundDevice、SoundFile 及 OpenCC。
+
+完整套件名稱及版本已記錄於專案中的 requirements.txt。
+
+環境安裝方式
+
+下載專案後，於程式資料夾開啟終端機，執行以下指令安裝相關套件：
+
+python -m pip install -r requirements.txt
+
+完成套件安裝及模型檔案配置後，即可執行主程式：
+
+python Main.py
 
 ### 五、專案下載與設定
 
