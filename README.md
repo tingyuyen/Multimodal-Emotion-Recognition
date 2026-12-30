@@ -116,4 +116,3 @@ Fusion Score = 0.5 × Text Score + 0.5 × Audio Score
 
 **Project Type:** Master's Thesis Research
 
-**Research Fields:** Artificial Intelligence, Emotion Recognition, Deep Learning, Multimodal Fusion
